@@ -391,7 +391,8 @@ def launch_gui() -> int:
 
     root = tk.Tk()
     root.title("XBOX Save > PengVIn/larc Save converter")
-    root.geometry("860x680")
+    root.minsize(760, 560)
+    root.geometry("860x720")
 
     source_var = tk.StringVar()
     target_var = tk.StringVar()
