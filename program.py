@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""XBOX Save > PengVIn/larc Save converter."""
+"""XBOX Save > PengVIn Save converter."""
 
 from __future__ import annotations
 
@@ -390,7 +390,7 @@ def launch_gui() -> int:
         return 2
 
     root = tk.Tk()
-    root.title("XBOX Save > PengVIn/larc Save converter")
+    root.title("XBOX Save > PengVIn Save converter")
     root.minsize(760, 560)
     root.geometry("860x720")
 
