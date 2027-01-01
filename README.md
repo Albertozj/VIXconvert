@@ -2,9 +2,9 @@
 
  
 
-**XBOX Save > PengVIn/larc Save converter** — A universal, Tkinter-based Python utility for scanning, verifying, and remapping versioned save game slots from Xbox/COS snapshots into PengVIn/larc profiles without overwriting existing versions.
+**XBOX Save > PengVIn Save converter** — A universal, Tkinter-based Python utility for scanning, verifying, and remapping versioned save game slots from Xbox/COS snapshots into PengVIn profiles without overwriting existing versions.
 
- 
+ **LARC MAY STILL FUNCTION**
 
 > **Unofficial Community Tool:** VIXconvert is not affiliated with, endorsed by, or associated with any game publisher, studio, or platform holder. Use at your own risk and always keep backups.
 
